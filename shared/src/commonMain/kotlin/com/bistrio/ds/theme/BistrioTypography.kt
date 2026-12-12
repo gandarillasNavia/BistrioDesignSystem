@@ -16,10 +16,6 @@ import org.jetbrains.compose.resources.Font
 
 private const val LINE_HEIGHT_FACTOR = 1.4f
 
-/**
- * Scale in sp (follows the system font size, HU-17). Nothing below 12 sp.
- * Screen title 22 SemiBold · section/card title 18 SemiBold · body and prices 16 · secondary 14 · labels 12 Medium.
- */
 @Composable
 fun bistrioTypography(): Typography {
     val nunito = FontFamily(
@@ -55,5 +51,4 @@ fun bistrioTypography(): Typography {
     }
 }
 
-/** Prices: main text size in bold. */
 val Typography.price: TextStyle get() = bodyLarge.copy(fontWeight = FontWeight.Bold)

@@ -4,7 +4,6 @@ import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-/** Brand palette. Each color has one job so every text/background pair keeps WCAG contrast (>= 4.5:1). */
 object BistrioPalette {
     val TurquoiseLight = Color(0xFF97D6D6)  // backgrounds and bars only, always with brown text on top
     val TurquoiseDark = Color(0xFF1F6F6F)   // text, icons and borders that can be touched

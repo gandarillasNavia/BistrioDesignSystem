@@ -10,7 +10,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 
-/** Light-turquoise bar with brown title; the back icon and actions are slots filled by the screen. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BistrioTopBar(

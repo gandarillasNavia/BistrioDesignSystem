@@ -6,7 +6,6 @@ import androidx.compose.ui.graphics.Color
 @Immutable
 data class StatusColor(val container: Color, val content: Color)
 
-/** Fixed colors for order and ticket states; never change them per screen. */
 @Immutable
 data class StatusColors(
     val pending: StatusColor,

@@ -9,7 +9,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.VisualTransformation
 
-/** Beige field with a dark-turquoise border; helper text keeps 4.7:1 contrast. */
 @Composable
 fun BistrioTextField(
     value: String,

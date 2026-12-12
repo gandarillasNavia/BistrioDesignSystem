@@ -14,7 +14,6 @@ import androidx.compose.ui.unit.dp
 
 private val MinTouchHeight = 48.dp
 
-/** Light-turquoise bar with brown text (5.3:1). Shows a spinner while [loading]. */
 @Composable
 fun PrimaryButton(
     text: String,

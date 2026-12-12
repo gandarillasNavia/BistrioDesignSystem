@@ -13,7 +13,6 @@ import androidx.compose.ui.unit.dp
 private val LocalSpacing = staticCompositionLocalOf { BistrioSpacing() }
 private val LocalStatusColors = staticCompositionLocalOf { DefaultStatusColors }
 
-// Provisional radii: to be checked against Figma.
 private val BistrioShapes = Shapes(
     small = RoundedCornerShape(8.dp),
     medium = RoundedCornerShape(12.dp),
@@ -35,7 +34,6 @@ fun BistrioTheme(content: @Composable () -> Unit) {
     }
 }
 
-/** Access to the tokens: `BistrioTheme.spacing.large`, `BistrioTheme.statusColors.ready`. */
 object BistrioTheme {
     val colors: ColorScheme @Composable get() = MaterialTheme.colorScheme
     val typography: Typography @Composable get() = MaterialTheme.typography
